@@ -1,0 +1,600 @@
+:root {
+    --yasil: #a1c927;
+    --qirmizi: #fd634d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.bggreen {
+    background: var(--yasil);
+}
+
+.bgred {
+    background: var(--qirmizi);
+}
+
+.txt-white {
+    color: #fff;
+}
+
+.iconsize {
+    font-size: 2.2em;
+}
+
+.paddingicon {
+    padding: 50px 0 25px 0;
+}
+
+.paddingtitle {
+    padding: 0 0 15px 0;
+}
+
+.paddingexp {
+    padding: 20px 0;
+    display: inline-block;
+}
+
+.ajustify {
+    text-align: justify;
+}
+
+.bgwhite {
+    background: white;
+}
+
+.margincard {
+    margin: 0 5px;
+}
+
+.vh44 {
+    height: 44vh;
+}
+
+.txtred {
+    color: var(--qirmizi);
+}
+
+.txtgreen {
+    color: var(--yasil);
+}
+
+.atxt {
+    text-align: center;
+}
+
+.txtdec {
+    text-decoration: underline var(--yasil);
+}
+
+.padtop {
+    padding-top: 10px;
+}
+
+.wid80 { width: 80%;}
+
+.fitnessfirst { background: url('img/fitnessfirst.jpg') center/cover;}
+
+.yourbody {
+    background: url('img/yourbody.jpg') center/cover;
+}
+
+.running {
+    background: url('img/running.jpg') center/cover;
+}
+
+.seaside {
+    background: url('img/seaside.jpg') center/cover;
+}
+
+.grape {
+    background: url("img/grape.jpg") center/cover;
+}
+
+.mango {
+    background: url("img/mango.jpg") center/cover;
+}
+
+.sunrise {
+    background: url("img/sunrise.jpg") center/cover;
+}
+
+.bgcolor {
+    background: #0c1119;
+}
+
+.facebook {
+    color: #2e3092;
+}
+
+.twitter {
+    color: #00adef;
+}
+
+.youtube {
+    color: #ed3123;
+}
+
+.linkedin {
+    color: #16198f;
+}
+
+.vh100 {
+    height: 100vh;
+}
+
+.vh80 {
+    height: 80vh;
+}
+
+.bgatach {
+    background-attachment: fixed;
+}
+
+header {
+    background: url('img/headerfoto.jpg') center/cover;
+    height: 100vh;
+    position: relative;
+    text-align: center;
+}
+
+header .headtitle {
+    position: absolute;
+    bottom: 20vh;
+    width: 100%;
+}
+
+
+.headtitle h2 {
+
+    font-size: 2em;
+    text-transform: uppercase;
+    color: #fff;
+
+}
+
+.headtitle h6 {
+
+    font:.9em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #ffffff;
+
+}
+menu li a {
+
+    font-size:.8em/1.5em; 
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+nav {
+    padding: 4.2vh 5.8vw;
+}
+menu {
+    padding: 15px 0 0 0;
+}
+.headtitle .h2slash {
+    color: var(--yasil);
+}
+.headtitle .h6slash {
+    color: var(--qirmizi);
+}
+.card1 i:hover{color: var(--qirmizi);
+transition: .3s ease;
+cursor: pointer;}
+
+menu li a:hover {
+    color: var(--yasil);
+    background: rgba(128, 128, 128, 0.297);
+    transition: 0.5s ease;
+}
+nav img {
+    width: 10%;
+}
+nav img:hover {
+    background: rgba(128, 128, 128, 0.297);
+}
+.first h6 {
+    padding-top: 10vh;
+    font-size: .8em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 100;
+    text-align: center;
+}
+.first h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: center;
+}
+.first p {
+
+    font-size: .8em;
+    color: #656e74;
+    font-weight: 400;
+    text-align: center;}
+
+.afirst {
+    text-align: center;
+    display: block;
+}
+
+.common .first i {
+    color: #e3e9e9;
+    display: block;
+    margin: auto;
+    padding: 24px 0;
+    font-size: 2em;
+
+}
+.common .first i:hover{color: var(--yasil);}
+.user i:hover{color: var(--yasil);}
+.divrow1i i:hover{color: var(--yasil);}
+.divrow2i i:hover{color:orange;}
+
+.redpart1 h6 {
+    padding-top: 10vh;
+    font-size: .8em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 100;
+    text-align: left;
+    padding-left: 10px;
+
+}
+
+.redpart1 h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: left;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+
+.redpart1 {
+    position: relative;
+}
+
+.redpart1 p {
+    padding-left: 10px;
+}
+
+.user i {
+    font-size: 2em;
+    color: #656e745c;
+    text-align: center;
+}
+
+.user {
+    position: absolute;
+    left: 20vw;
+    top: 10vh;
+}
+
+.text2 h1 {
+    font-size:2.5em;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 300;
+    padding: 60px 0 0 60px;
+}
+
+.text2 p {
+    font-size:.8em;
+    line-height: 21px;
+    color: #ffffff;
+    font-weight: 400;
+    padding: 37px 0 0 60px;
+}
+
+.displaymango {
+    display: inline-block;
+}
+
+.row1 h6 {
+    padding-top: 6vh;
+    font-size: .8em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 100;
+    text-align: left;
+    padding-left: 10px;
+
+}
+
+.row1 h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: left;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+
+.row1 p {
+    padding-left: 10px;
+    font-size: .9em;
+    color: #656e74;
+    font-weight: 400;
+   
+}
+
+.row1i {
+    font-size: 2em;
+    color: #656e7453;
+    padding-bottom: 20px;
+}
+
+.divrow1i {
+    text-align: center;
+}
+
+.row2 h4 {
+    font-size:1.1em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 100;
+    padding-top: 20px;
+}
+
+.row2 h2 {
+    font-size: 2.2em;
+    line-height: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    padding: 15px 0;
+}
+
+.row2 p {
+    font-size:.9em;
+    font-weight: 400;
+    padding: 0 5px;
+}
+
+.row2i {
+    font-size: 2em;
+    color: #f5f5f5;
+    padding-bottom: 20px;
+}
+
+.divrow2i {
+    text-align: center;
+}
+
+.align {
+    text-align: center;
+}
+
+.content h2 {
+    text-shadow: 3px 3px 5px black;
+    font-size:2em;
+    letter-spacing: 0px;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: center;
+}
+
+.content h2:hover {
+    color: var(--yasil);
+    transition: .5s ease;
+}
+
+.content p {
+    text-shadow: 3px 3px 5px black;
+    font-size: 1em;
+    letter-spacing: 0px;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: center;
+}
+
+.content p:hover {
+    color: var(--yasil);
+    transition: .5s ease;
+
+}
+
+.position {
+    position: relative;
+}
+
+.content {
+    position: absolute;
+    top: 35vh;
+    left: 8vw;
+}
+
+.foot1 p {
+    padding-top: 15px;
+    font-size:.9em;
+    line-height: 24px;
+    color: #8297a7;
+    font-weight: 400;
+
+}
+
+.foot1 h4 {
+    padding-top: 10vh;
+    font-size: 1em;
+    line-height: 12px;
+    color: #fff;
+    font-weight: 400;
+
+}
+
+.foot1 h4:hover {
+    color: #ed3123;
+    transition: .3s ease;
+}
+
+.foot1 i {
+    font-size: 2em;
+    padding-top: 15px;
+}
+
+.foot1 i:hover {
+    color: #a1c927;
+    transition: .4s ease;
+}
+
+.foot2 {
+    margin-top: 25px;
+}
+
+.foot2 a {
+    background: var(--yasil);
+    padding: 10px 7px;
+    text-shadow: 2px 2px 5px black;
+    border-radius: 7px;
+}
+
+.foot2 input {
+    height: 6vh;
+    margin-right: 8px;
+    border-radius: 7px;
+}
+
+.foot2 input:hover {
+    background: rgba(197, 193, 193, 0.689);
+    border: none;
+
+}
+
+.foot2 input::placeholder {
+    padding-left: 7px;
+    color: black;
+}
+
+.foot2 a:hover {
+    background: rgba(197, 193, 193, 0.689);
+    color: var(--yasil);
+}
+
+.vw22 {
+    width: 22%;
+}
+
+
+@media only screen and (min-width: 768px) {
+    .container {
+        max-width: 1180px;
+        margin: auto;
+    }
+
+    header {
+        text-align: initial;
+    }
+
+    menu {
+        float: right;
+    }
+
+    menu li {
+        display: inline-block;
+        padding: 0 1.8vw;
+    }
+
+    .headtitle {
+        width: initial;
+        padding-left: 6vw;
+    }
+
+    .headtitle h2 {
+        font-size: 2em;
+    }
+
+    .headtitle h6 {
+        font-size: 1.2em;
+    }
+
+    .container .card1 {
+        width: 23%;
+        display: inline-block;
+    }
+
+    .firstwid1 {
+        width: 33.33%;
+    }
+
+    .firstwid2 {
+        width: 66.66%;
+    }
+
+    .fleft {
+        float: left;
+    }
+
+    .fright {
+        float: right;
+    }
+
+    .first::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+    .redpart1:after {
+        content: '';
+        display: block;
+        clear: both;
+    }
+
+    .row1 {
+        width: 66.66%;
+        float: left;
+    }
+
+    .row2 {
+        width: 33.33%;
+        float: left;
+    }
+
+    .content {
+        left: 22vw;
+    }
+
+    .row1::after,
+    .row2::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+    .redpart2 {
+        content: '';
+        display: block;
+        clear: both;
+    }
+
+    .content h2 {
+        font-size: 3em;
+    }
+
+    .footwidth {
+        width: 33.33%;
+    }
+
+    .foot1::after {
+        content: '';
+        display: block;
+        clear: both;
+    }
+
+    .foot2::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+}
